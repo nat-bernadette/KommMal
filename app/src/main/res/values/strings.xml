@@ -1,3 +1,22 @@
 <resources>
     <string name="app_name">KommMal</string>
+
+    <!-- Headings -->
+    <string name="join_now">Jetzt beitreten</string>
+
+    <!-- Form Labels -->
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="re_password">Confirm password</string>
+
+
+    <!-- Input Hints -->
+    <string name="username_hint">Enter your username</string>
+    <string name="password_hint">Enter your password</string>
+    <string name="re_password_hint">Reenter your password</string>
+
+    <!-- Button String -->
+    <string name="register">Register</string>
+
+
 </resources>

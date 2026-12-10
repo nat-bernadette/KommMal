@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "821648164984",
+    "project_id": "komm-mal-1dc8f",
+    "storage_bucket": "komm-mal-1dc8f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:821648164984:android:b031c010c983cbcb8e858d",
+        "android_client_info": {
+          "package_name": "com.example.kommmal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGxRvAR-fFbTJn_-YAm1xL7TJavbe7WJA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
