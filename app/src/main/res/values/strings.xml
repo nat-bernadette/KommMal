@@ -3,6 +3,7 @@
 
     <!-- Headings -->
     <string name="join_now">Jetzt beitreten</string>
+    <string name="login_text">Einloggen</string>
 
     <!-- Form Labels -->
     <string name="username">Username</string>
@@ -17,6 +18,6 @@
 
     <!-- Button String -->
     <string name="register">Register</string>
-
+    <string name="login">Login</string>
 
 </resources>

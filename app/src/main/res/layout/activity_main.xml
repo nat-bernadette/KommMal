@@ -1,4 +1,3 @@
-
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
@@ -95,7 +94,7 @@
         <Button
             android:id="@+id/btnRegister"
             style="@style/PrimaryButton"
-            android:text="Register" />
+            android:text="@string/register" />
 
     </LinearLayout>
 
